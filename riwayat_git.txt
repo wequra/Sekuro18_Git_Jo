@@ -1,0 +1,6 @@
+*   7079433 Merge
+|\  
+| * b794663 Versi 1
+* | 403255e Versi 2
+|/  
+* 4187d37 Inisialisasi gitbuh
